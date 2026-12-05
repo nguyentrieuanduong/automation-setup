@@ -161,6 +161,29 @@ brew analytics off
         cs install scala:2.12.18 && cs install scalac:2.12.18
         ```
 
+- Install [uv](https://docs.astral.sh/uv/):
+
+    ```shell
+    brew install uv
+    ```
+
+    Create local environment only:
+
+    ```shell
+    uv venv ./envs --python 3.14
+    uv pip install --python ./envs ruff "pyright[nodejs]" pytest pytest-mock pytest-cov hypothesis pre-commit pyyaml jinja2
+    ```
+
+    Initiate local environment with config files:
+
+    ```shell
+    # uv init --python 3.14
+    uv init --bare --python 3.14
+    export UV_PROJECT_ENVIRONMENT=./envs
+    uv add --dev ruff "pyright[nodejs]" pytest pytest-mock pytest-cov hypothesis pre-commit
+    uv add pyyaml jinja2
+    ```
+
 - Install [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) or [Anaconda](https://www.anaconda.com/):
 
     ```shell
