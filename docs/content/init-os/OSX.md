@@ -248,6 +248,19 @@ brew analytics off
     # fnm install 24 && fnm default 24
     ```
 
+- Install [Claude Code](https://code.claude.com/docs/en/quickstart#homebrew):
+
+    ```shell
+    # brew install --cask claude-code
+    brew install --cask claude-code@latest
+    ```
+
+- Install [Codex CLI](https://learn.chatgpt.com/docs/codex/cli#getting-started):
+
+    ```shell
+    brew install --cask codex
+    ```
+
 - Install [Dbeaver](https://dbeaver.io/):
 
     ```shell
