@@ -296,6 +296,16 @@ brew analytics off
     brew install mysql pkg-config
     ```
 
+- Install [adb](https://developer.android.com/tools/releases/platform-tools) and [scrcpy](https://github.com/Genymobile/scrcpy):
+
+    ```shell
+    brew install --cask android-platform-tools
+    ```
+
+    ```shell
+    brew install scrcpy
+    ```
+
 ---
 
 ### Other installations
